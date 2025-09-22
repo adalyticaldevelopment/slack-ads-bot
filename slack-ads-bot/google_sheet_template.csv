@@ -1,0 +1,4 @@
+label,customer_id,slack_channel_id,currency_code,manager_slack_user_id
+Personalised Favours,1234567890,,AUD,
+Booze Bar Box,9876543210,,AUD,
+Example Client,1111111111,,USD,
